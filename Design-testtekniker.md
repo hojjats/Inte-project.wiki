@@ -1,3 +1,3 @@
 # BattleModule - Tillståndsmaskin
 
-![Tillståndsmaskin](https://drive.google.com/file/d/1J8lJ2APGpvl16dJ6yXbkjb-FksRW5Dir/view?usp=sharing)
+![Tillståndsmaskin](https://lh3.google.com/u/0/d/1J8lJ2APGpvl16dJ6yXbkjb-FksRW5Dir=w2880-h1534-iv1)
